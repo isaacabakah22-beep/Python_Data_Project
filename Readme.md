@@ -1,6 +1,6 @@
 # Overview
 
-Welcome to my analysis of the data job market in Germany. I built this project to learn which skills to focus on as I aim for a data role there. It looks at the skills employers request most, how that demand changes over the year, and what those skills pay.
+Welcome to my analysis of the data job market in Germany. I built this project to learn which skills to focus on for people who are targetting a data role in Germany. It looks at the skills employers request most, how that demand changes over the year, and what those skills pay.
 
 The data comes from Luke Barousse's Python Course. It holds job titles, salaries, locations, and skills for 2023. I used Python to answer four questions.
 
