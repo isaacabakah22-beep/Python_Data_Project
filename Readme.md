@@ -51,7 +51,7 @@ plt.show()
 ```
 
 # Results
-![Top_Demanded_Skills_Visual](3_Project_Python\Images\Skill_Demand_Top_3.png)
+![Top Demanded Skills](3_Project_Python/Images/Skill_Demand_Top_3.png)
 
 # Insights
 SQL and Python lead in all three roles. If you learn only two skills, pick these.
@@ -105,7 +105,7 @@ plt.show()
 ```
 
 # Result
-![Trending SKills](3_Project_Python\Images\skills_trending.png)
+![Trending Skills](3_Project_Python/Images/skills_trending.png)
 
 
 # Insights:
@@ -141,7 +141,7 @@ plt.show()
 ```
 
 ## Result
-![Salary Distribution](3_Project_Python\Images\Salary_Distribution.png)
+![Salary Distribution](3_Project_Python/Images/Salary_Distribution.png)
 *Box plot displaying salary distribution for Top 6 data science science jobs in Geramny*
 
 # Insights
@@ -168,7 +168,7 @@ plt.show()
 ```
 
 # Results
-![Optimal Skills required for a Data Analyst in Germany](3_Project_Python\Images\Optimal_Skills.png)
+![Optimal Skills](3_Project_Python/Images/Optimal_Skills.png)
 *Scarter Plot Displaying the optimal skills needed to be a data analyst in Germany*
 
 # Insights
