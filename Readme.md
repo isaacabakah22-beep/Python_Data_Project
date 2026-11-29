@@ -1,6 +1,6 @@
 # Overview
 
-Welcome to my analysis of the data job market in Germany. I built this project to learn which skills to focus on for people who are targetting a data role in Germany. It looks at the skills employers request most, how that demand changes over the year, and what those skills pay.
+Welcome to my analysis of the data job market in Germany. I built this project to learn which skills to look out for when one is targetting a data role in Germany. It looks at the skills employers request most, how that demand changes over the year, and what those skills pay.
 
 The data comes from Luke Barousse's Python Course. It holds job titles, salaries, locations, and skills for 2023. I used Python to answer four questions.
 
@@ -15,7 +15,7 @@ The data comes from Luke Barousse's Python Course. It holds job titles, salaries
 Python, pandas, matplotlib, seaborn, Jupyter Notebook, VS Code, and Git.
 
 # Breakdown
-## 1. Most Demanded Skills for the Top 3 Data Science Roles in Germany
+## 1. Most Demanded Skills for the Top 3 Data Roles in Germany
 I picked the three most posted data roles in Germany and ranked the top five skills for each. This shows which skills to learn first for anyone targeting data roles.
 
 View my notebook with detailed steps here : [Skills_Demand.ipynb](3_Project_Python/3.2_Skills_Demand.ipynb)
@@ -123,7 +123,7 @@ Note: the data covers 2023 only. The chart shows the share of postings, not the 
 
 # Breakdown
 
-## 3. Salary of Data Science Jobs in Germany
+## 3. Salary for top Data roles Jobs in Germany
 
 ### Visualization
 
@@ -142,7 +142,7 @@ plt.show()
 
 ## Result
 ![Salary Distribution](3_Project_Python/Images/Salary_Distribution.png)
-*Box plot displaying salary distribution for Top 6 data science science jobs in Geramny*
+*Box plot displaying salary distribution for Top 6 data jobs in Germany*
 
 # Insights
 
@@ -157,7 +157,7 @@ My takeaway: move toward engineering or senior roles to raise your pay.
 Note: Germany has few postings with salary data, so treat these numbers as a rough guide.
 
 # Breakdown
-## 4. Optimal Skill to Learn for Data Analyst in Germany
+## 4. Optimal Skill to Learn for Data roles in Germany
 
 ## Data Visualization
 ```python
