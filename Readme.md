@@ -52,6 +52,7 @@ plt.show()
 
 # Results
 ![Top Demanded Skills](3_Project_Python/Images/Skill_Demand_Top_3.png)
+* Bar graph showing counts of job postings in Germany for the year 2023*
 
 # Insights
 SQL and Python lead in all three roles. If you learn only two skills, pick these.
@@ -106,6 +107,7 @@ plt.show()
 
 # Result
 ![Trending Skills](3_Project_Python/Images/skills_trending.png)
+*Linechart showing trending skills Data Analysts in Germany* 
 
 
 # Insights:
